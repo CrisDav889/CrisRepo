@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Cristhian Dávila | Portafolio</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/bootstrap-custom.css">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Animation Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav-shell" id="nav">
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo">Cristhian Dávila</a>
+
+      <ul class="nav-links d-none d-md-flex">
+        <li><a href="#proyectos">Proyectos</a></li>
+
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://github.com/CrisDav889" target="_blank" aria-label="GitHub" class="nav-icon">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/cristhian-d%C3%A1vila-482582277/" target="_blank" aria-label="LinkedIn" class="nav-icon">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <button class="nav-toggle d-md-none" type="button" data-menu-toggle aria-label="Abrir menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" data-menu-close aria-label="Cerrar menu">
+      <i class="fas fa-times"></i>
+    </button>
+    <ul>
+      <li><a href="#proyectos" data-menu-link>Proyectos</a></li>
+      <li><a href="#contacto" data-menu-link>Contacto</a></li>
+    </ul>
+    <div class="mobile-social">
+      <a href="https://github.com/CrisDav889" target="_blank" aria-label="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/cristhian-davila/" target="_blank" aria-label="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg">
+      <div class="hero-glow"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <p class="hero-kicker">Software Developer</p>
+        <h1 class="hero-title">Software Developer</h1>
+        <p class="hero-headline">Creador web con foco en impacto real.</p>
+        <p class="hero-manifesto">Mi norte: resolver problematicas de la mejor forma posible.</p>
+        <p class="hero-desc">
+          Construyo sistemas que escalan sin perder claridad: interfaces rapidas, APIs solidas y despliegues confiables.
+        </p>
+        <div class="hero-cta">
+          <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+          <a href="#contacto" class="btn-ghost">Hablemos</a>
+        </div>
+        <div class="hero-tags">
+          <span>Microservicios</span>
+          <span>Frontend systems</span>
+          <span>Cloud native</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-interactive" aria-hidden="true">
+      <div class="hero-orb orb-one"></div>
+      <div class="hero-orb orb-two"></div>
+      <div class="hero-orb orb-three"></div>
+      <div class="hero-puck"></div>
+      <div class="hero-rings"></div>
+    </div>
+  </section>
+
+  <!-- Projects / Articles -->
+  <section id="proyectos" class="section">
+    <div id="articulos" class="anchor-offset"></div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// Proyectos reales</span>
+        <h2 class="section-title">Carousel de iniciativas tecnicas</h2>
+        <p class="section-desc">Proyectos que viven en mi GitHub y muestran trabajo real.</p>
+      </div>
+
+      <div class="carousel" data-carousel>
+        <button class="carousel-btn" data-carousel-btn="prev" aria-label="Anterior">
+          <i class="fas fa-arrow-left"></i>
+        </button>
+        <div class="carousel-wrapper">
+          <div class="carousel-track" data-carousel-track>
+          <article class="carousel-card reveal">
+            <div class="card-media media-one">
+              <img src="assets/tubox.png" alt="Proyecto TuBoxExpress">
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Proyecto</p>
+              <h3 class="card-title">TuBoxExpress</h3>
+              <p class="card-desc">Clon del proyecto TuBoxExpress alojado en GitHub.</p>
+              <a href="https://github.com/CrisDav889/TuBoxExpress" target="_blank" rel="noopener noreferrer" class="card-link">
+                <i class="fab fa-github"></i>
+                <span>Ver en GitHub</span>
+              </a>
+            </div>
+          </article>
+          <article class="carousel-card reveal">
+            <div class="card-media media-two">
+              <img src="assets/reporte data.png" alt="Proyecto Analisis de Datos">
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Proyecto</p>
+              <h3 class="card-title">Reporte Profesional Automatizado</h3>
+              <p class="card-desc">Análisis desarrollado en Python utilizando bibliotecas de ciencia de datos para procesar datos simulados.</p>
+              <a href="https://github.com/CrisDav889/Reporte-Profesional-Automatizado-Jupyter-Notebook" target="_blank" rel="noopener noreferrer" class="card-link">
+                <i class="fab fa-github"></i>
+                <span>Ver en GitHub</span>
+              </a>
+            </div>
+          </article>
+          <article class="carousel-card reveal">
+            <div class="card-media media-three">
+              <img src="assets/clima.png" alt="Proyecto API del clima">
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Proyecto</p>
+              <h3 class="card-title">Clima en Tiempo Real</h3>
+              <p class="card-desc">Consulta el clima de cualquier ciudad en tiempo real con Python.</p>
+              <a href="https://github.com/CrisDav889/Clima-en-Tiempo-Real" target="_blank" rel="noopener noreferrer" class="card-link">
+                <i class="fab fa-github"></i>
+                <span>Ver en GitHub</span>
+              </a>
+            </div>
+          </article>
+          <article class="carousel-card reveal">
+            <div class="card-media media-four">
+              <img src="assets/sistemas de ecuaciones.png" alt="Proyecto calculadora de ecuaciones">
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Proyecto</p>
+              <h3 class="card-title">Calculadora de Sistemas de Ecuaciones 2x2</h3>
+              <p class="card-desc">Resuelve ecuaciones por matrices con el metodo de Cramer.</p>
+              <a href="https://github.com/CrisDav889/Calculadora-de-Sistemas-de-Ecuaciones-2x2" target="_blank" rel="noopener noreferrer" class="card-link">
+                <i class="fab fa-github"></i>
+                <span>Ver en GitHub</span>
+              </a>
+            </div>
+          </article>
+          <article class="carousel-card reveal">
+            <div class="card-media media-five">
+              <img src="assets/distro.png" alt="Proyecto Personalización">
+            </div>
+            <div class="card-body">
+              <p class="card-kicker">Proyecto</p>
+              <h3 class="card-title">Personalización de Distribución Linux</h3>
+              <p class="card-desc">Configuración y personalización de una distribución Linux arch based con bspwm.</p>
+              
+              </a>
+            </div>
+          </article>
+        </div>
+          <div class="carousel-fade"></div>
+        </div>
+        <button class="carousel-btn" data-carousel-btn="next" aria-label="Siguiente">
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="habilidades" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// Skill Matrix</span>
+        <h2 class="section-title">Stack tecnologico</h2>
+        <p class="section-desc">Bloques redondeados para escanear el stack en segundos.</p>
+      </div>
+
+      <div class="skill-grid">
+        <div class="skill-group reveal">
+          <h3 class="skill-title">Desarrollo y Programacion</h3>
+          <div class="skill-pills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Bootstrap</span>
+            <span>PHP</span>
+            <span>SQL (basico)</span>
+            <span>Python</span>
+            <span>GitHub</span>
+            <span>Jupyter Notebook</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-title">Soporte y Herramientas</h3>
+          <div class="skill-pills">
+            <span>Mantenimiento de equipos</span>
+            <span>Linux (terminal)</span>
+            <span>Office365</span>
+            <span>VS Code</span>
+            <span>Opencode (CLI)</span>
+            <span>Claude-code (CLI)</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-title">Habilidades Blandas</h3>
+          <div class="skill-pills">
+            <span>Comunicacion</span>
+            <span>Adaptacion</span>
+            <span>Responsabilidad</span>
+            <span>Pensamiento critico</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3 class="skill-title">Idiomas</h3>
+          <div class="skill-pills">
+            <span>Espanol (nativo)</span>
+            <span>Ingles tecnico (en progreso)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trayectoria -->
+  <section id="trayectoria" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">// Trayectoria</span>
+        <h2 class="section-title">Experiencia y certificaciones</h2>
+        <p class="section-desc">Evolucion profesional enfocada en calidad y confiabilidad tecnica.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-card reveal">
+          <div class="timeline-media">
+            <img src="assets/tubox.png" alt="TuBoxExpress">
+          </div>
+          <div class="timeline-body">
+            <p class="timeline-kicker">Experiencia</p>
+            <h3 class="timeline-title">Desarrollador Web · tuboxexpress.com</h3>
+            <p class="timeline-meta">Marzo 2025 - Julio 2025</p>
+            <p class="card-desc">Gestion integral del sitio: estructura, estilo y dinamismo con foco en responsive y librerias modernas.</p>
+          
+
+        </article>
+        <article class="timeline-card reveal">
+          <div class="timeline-media">
+            <img src="assets/Certificado 1.png" alt="Certificado Google">
+          </div>
+          <div class="timeline-body">
+            <p class="timeline-kicker">Certificacion</p>
+            <h3 class="timeline-title">Competencias digitales para profesionales</h3>
+            <p class="timeline-meta">Google Skillshop · Diciembre 2024</p>
+            <a href="https://skillshop.exceedlms.com/student/award/dyFtXiXAPHiqx3QHLchWhmXg" target="_blank" class="timeline-link">Ver credencial</a>
+          </div>
+        </article>
+        <article class="timeline-card reveal">
+          <div class="timeline-media">
+            <img src="assets/Certificado 2.png" alt="Certificado HTML CSS">
+          </div>
+          <div class="timeline-body">
+            <p class="timeline-kicker">Certificacion</p>
+            <h3 class="timeline-title">Desarrollo web con HTML/CSS</h3>
+            <p class="timeline-meta">Google Skillshop · Diciembre 2024</p>
+            <a href="https://skillshop.exceedlms.com/student/award/7XDESQDfAPLGj3uWpp26sFZs" target="_blank" class="timeline-link">Ver credencial</a>
+          </div>
+        </article>
+        <article class="timeline-card reveal">
+          <div class="timeline-media">
+            <img src="assets/Certificado 3.png" alt="Certificado Python">
+          </div>
+          <div class="timeline-body">
+            <p class="timeline-kicker">Certificacion</p>
+            <h3 class="timeline-title">Python 101 for Data Science</h3>
+            <p class="timeline-meta">IBM · Diciembre 2024</p>
+            <a href="https://courses.cognitiveclass.ai/certificates/542e80f5531744f9be80d3d3407cae8e" target="_blank" class="timeline-link">Ver credencial</a>
+          </div>
+        </article>
+        s
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contacto" class="contact-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-6">
+          <div class="contact-card">
+            <span class="section-label">// Contacto</span>
+            <h2 class="contact-title">Listo para construir el siguiente producto</h2>
+            <p class="contact-desc">Disponible para proyectos full-stack, modernizacion de plataformas y soporte tecnico avanzado.</p>
+
+            <div class="contact-list">
+              <a href="mailto:davcris889@gmail.com" class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>Email</span>
+                <span class="contact-value">davcris889@gmail.com</span>
+              </a>
+              <a href="https://www.linkedin.com/in/cristhian-davila/" target="_blank" class="contact-item">
+                <i class="fab fa-linkedin-in"></i>
+                <span>LinkedIn</span>
+                <span class="contact-value">Cristhian Davila</span>
+              </a>
+              <a href="https://www.instagram.com/cris_dav47" target="_blank" class="contact-item">
+                <i class="fab fa-instagram"></i>
+                <span>Instagram</span>
+                <span class="contact-value">@cris_dav47</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-text-custom">&copy; 2024 Cristhian Andres Davila Morales.</p>
+        <div class="footer-social-custom">
+          <a href="https://github.com/CrisDav889" target="_blank" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/cristhian-davila/" target="_blank" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Main JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
