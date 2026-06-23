@@ -9,9 +9,7 @@ function init() {
   setupMobileMenu();
   setupSmoothScroll();
   setupReveal();
-  setupCarousel();
   setupHeroInteraction();
-  setupCarouselTouch();
 }
 
 function setupNavbar() {
@@ -60,75 +58,10 @@ function setupReveal() {
         }
       });
     },
-    { threshold: 0.2 }
+    { threshold: 0.15 }
   );
 
   elements.forEach(el => observer.observe(el));
-}
-
-function setupCarousel() {
-  const carousel = document.querySelector('[data-carousel]');
-  const track = document.querySelector('[data-carousel-track]');
-  if (!carousel || !track) return;
-
-  carousel.querySelectorAll('[data-carousel-btn]').forEach(button => {
-    button.addEventListener('click', () => {
-      const direction = button.dataset.carouselBtn === 'next' ? 1 : -1;
-      const scrollAmount = track.clientWidth * 0.75 * direction;
-      track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-    });
-  });
-}
-
-function setupCarouselTouch() {
-  const track = document.querySelector('[data-carousel-track]');
-  if (!track) return;
-
-  let startX = 0;
-  let scrollLeft = 0;
-  let isDragging = false;
-
-  track.addEventListener('touchstart', e => {
-    startX = e.touches[0].pageX - track.offsetLeft;
-    scrollLeft = track.scrollLeft;
-    isDragging = true;
-  }, { passive: true });
-
-  track.addEventListener('touchmove', e => {
-    if (!isDragging) return;
-    const x = e.touches[0].pageX - track.offsetLeft;
-    const walk = (x - startX) * 1.5;
-    track.scrollLeft = scrollLeft - walk;
-  }, { passive: true });
-
-  track.addEventListener('touchend', () => {
-    isDragging = false;
-  }, { passive: true });
-
-  track.addEventListener('mousedown', e => {
-    startX = e.pageX - track.offsetLeft;
-    scrollLeft = track.scrollLeft;
-    isDragging = true;
-    track.style.cursor = 'grabbing';
-  });
-
-  track.addEventListener('mousemove', e => {
-    if (!isDragging) return;
-    e.preventDefault();
-    const x = e.pageX - track.offsetLeft;
-    const walk = (x - startX) * 1.5;
-    track.scrollLeft = scrollLeft - walk;
-  });
-
-  track.addEventListener('mouseup', () => {
-    isDragging = false;
-    track.style.cursor = 'grab';
-  });
-
-  track.addEventListener('mouseleave', () => {
-    isDragging = false;
-    track.style.cursor = 'grab';
-  });
 }
 
 function setupHeroInteraction() {

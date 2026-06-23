@@ -56,7 +56,7 @@
       <a href="https://github.com/CrisDav889" target="_blank" aria-label="GitHub">
         <i class="fab fa-github"></i>
       </a>
-      <a href="https://www.linkedin.com/in/cristhian-davila/" target="_blank" aria-label="LinkedIn">
+      <a href="https://www.linkedin.com/in/cristhian-d%C3%A1vila-482582277/" target="_blank" aria-label="LinkedIn">
         <i class="fab fa-linkedin-in"></i>
       </a>
     </div>
@@ -98,96 +98,108 @@
     </div>
   </section>
 
-  <!-- Projects / Articles -->
+  <!-- Projects -->
   <section id="proyectos" class="section">
     <div id="articulos" class="anchor-offset"></div>
     <div class="container">
       <div class="section-header">
         <span class="section-label">// Proyectos reales</span>
-        <h2 class="section-title">Carousel de iniciativas tecnicas</h2>
+        <h2 class="section-title">Iniciativas tecnicas</h2>
         <p class="section-desc">Proyectos que viven en mi GitHub y muestran trabajo real.</p>
       </div>
 
-      <div class="carousel" data-carousel>
-        <button class="carousel-btn" data-carousel-btn="prev" aria-label="Anterior">
-          <i class="fas fa-arrow-left"></i>
-        </button>
-        <div class="carousel-wrapper">
-          <div class="carousel-track" data-carousel-track>
-          <article class="carousel-card reveal">
-            <div class="card-media media-one">
-              <img src="assets/tubox.png" alt="Proyecto TuBoxExpress">
+      <div class="projects-grid">
+        <article class="project-card project-card--featured reveal">
+          <div class="project-card__media">
+            <img src="assets/tubox.png" alt="Proyecto TuBoxExpress">
+            <div class="project-card__overlay"></div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__chips">
+              <span class="chip chip--accent">HTML</span>
+              <span class="chip chip--accent">CSS</span>
+              <span class="chip chip--accent">JavaScript</span>
             </div>
-            <div class="card-body">
-              <p class="card-kicker">Proyecto</p>
-              <h3 class="card-title">TuBoxExpress</h3>
-              <p class="card-desc">Clon del proyecto TuBoxExpress alojado en GitHub.</p>
-              <a href="https://github.com/CrisDav889/TuBoxExpress" target="_blank" rel="noopener noreferrer" class="card-link">
-                <i class="fab fa-github"></i>
-                <span>Ver en GitHub</span>
-              </a>
+            <h3 class="project-card__title">TuBoxExpress</h3>
+            <p class="project-card__desc">Clon del proyecto TuBoxExpress alojado en GitHub. Desarrollo web completo con enfoque en responsive y experiencia de usuario.</p>
+            <a href="https://github.com/CrisDav889/TuBoxExpress" target="_blank" rel="noopener noreferrer" class="project-card__link">
+              <i class="fab fa-github"></i>
+              <span>Ver en GitHub</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__media">
+            <img src="assets/reporte data.png" alt="Proyecto Analisis de Datos">
+            <div class="project-card__overlay"></div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__chips">
+              <span class="chip chip--green">Python</span>
+              <span class="chip chip--green">Jupyter</span>
             </div>
-          </article>
-          <article class="carousel-card reveal">
-            <div class="card-media media-two">
-              <img src="assets/reporte data.png" alt="Proyecto Analisis de Datos">
+            <h3 class="project-card__title">Reporte Profesional Automatizado</h3>
+            <p class="project-card__desc">Analisis desarrollado en Python utilizando bibliotecas de ciencia de datos para procesar datos simulados.</p>
+            <a href="https://github.com/CrisDav889/Reporte-Profesional-Automatizado-Jupyter-Notebook" target="_blank" rel="noopener noreferrer" class="project-card__link">
+              <i class="fab fa-github"></i>
+              <span>Ver en GitHub</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__media">
+            <img src="assets/clima.png" alt="Proyecto API del clima">
+            <div class="project-card__overlay"></div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__chips">
+              <span class="chip chip--green">Python</span>
+              <span class="chip chip--blue">API</span>
             </div>
-            <div class="card-body">
-              <p class="card-kicker">Proyecto</p>
-              <h3 class="card-title">Reporte Profesional Automatizado</h3>
-              <p class="card-desc">Análisis desarrollado en Python utilizando bibliotecas de ciencia de datos para procesar datos simulados.</p>
-              <a href="https://github.com/CrisDav889/Reporte-Profesional-Automatizado-Jupyter-Notebook" target="_blank" rel="noopener noreferrer" class="card-link">
-                <i class="fab fa-github"></i>
-                <span>Ver en GitHub</span>
-              </a>
+            <h3 class="project-card__title">Clima en Tiempo Real</h3>
+            <p class="project-card__desc">Consulta el clima de cualquier ciudad en tiempo real con Python.</p>
+            <a href="https://github.com/CrisDav889/Clima-en-Tiempo-Real" target="_blank" rel="noopener noreferrer" class="project-card__link">
+              <i class="fab fa-github"></i>
+              <span>Ver en GitHub</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__media">
+            <img src="assets/sistemas de ecuaciones.png" alt="Proyecto calculadora de ecuaciones">
+            <div class="project-card__overlay"></div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__chips">
+              <span class="chip chip--pink">Matrices</span>
+              <span class="chip chip--pink">Cramer</span>
             </div>
-          </article>
-          <article class="carousel-card reveal">
-            <div class="card-media media-three">
-              <img src="assets/clima.png" alt="Proyecto API del clima">
+            <h3 class="project-card__title">Calculadora de Ecuaciones 2x2</h3>
+            <p class="project-card__desc">Resuelve ecuaciones por matrices con el metodo de Cramer.</p>
+            <a href="https://github.com/CrisDav889/Calculadora-de-Sistemas-de-Ecuaciones-2x2" target="_blank" rel="noopener noreferrer" class="project-card__link">
+              <i class="fab fa-github"></i>
+              <span>Ver en GitHub</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__media">
+            <img src="assets/distro.png" alt="Proyecto Personalizacion Linux">
+            <div class="project-card__overlay"></div>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__chips">
+              <span class="chip chip--orange">Linux</span>
+              <span class="chip chip--orange">Bspwm</span>
             </div>
-            <div class="card-body">
-              <p class="card-kicker">Proyecto</p>
-              <h3 class="card-title">Clima en Tiempo Real</h3>
-              <p class="card-desc">Consulta el clima de cualquier ciudad en tiempo real con Python.</p>
-              <a href="https://github.com/CrisDav889/Clima-en-Tiempo-Real" target="_blank" rel="noopener noreferrer" class="card-link">
-                <i class="fab fa-github"></i>
-                <span>Ver en GitHub</span>
-              </a>
-            </div>
-          </article>
-          <article class="carousel-card reveal">
-            <div class="card-media media-four">
-              <img src="assets/sistemas de ecuaciones.png" alt="Proyecto calculadora de ecuaciones">
-            </div>
-            <div class="card-body">
-              <p class="card-kicker">Proyecto</p>
-              <h3 class="card-title">Calculadora de Sistemas de Ecuaciones 2x2</h3>
-              <p class="card-desc">Resuelve ecuaciones por matrices con el metodo de Cramer.</p>
-              <a href="https://github.com/CrisDav889/Calculadora-de-Sistemas-de-Ecuaciones-2x2" target="_blank" rel="noopener noreferrer" class="card-link">
-                <i class="fab fa-github"></i>
-                <span>Ver en GitHub</span>
-              </a>
-            </div>
-          </article>
-          <article class="carousel-card reveal">
-            <div class="card-media media-five">
-              <img src="assets/distro.png" alt="Proyecto Personalización">
-            </div>
-            <div class="card-body">
-              <p class="card-kicker">Proyecto</p>
-              <h3 class="card-title">Personalización de Distribución Linux</h3>
-              <p class="card-desc">Configuración y personalización de una distribución Linux arch based con bspwm.</p>
-              
-              </a>
-            </div>
-          </article>
-        </div>
-          <div class="carousel-fade"></div>
-        </div>
-        <button class="carousel-btn" data-carousel-btn="next" aria-label="Siguiente">
-          <i class="fas fa-arrow-right"></i>
-        </button>
+            <h3 class="project-card__title">Personalizacion de Distro Linux</h3>
+            <p class="project-card__desc">Configuracion y personalizacion de una distribucion Linux arch based con bspwm.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -323,7 +335,7 @@
                 <span>Email</span>
                 <span class="contact-value">davcris889@gmail.com</span>
               </a>
-              <a href="https://www.linkedin.com/in/cristhian-davila/" target="_blank" class="contact-item">
+              <a href="https://www.linkedin.com/in/cristhian-d%C3%A1vila-482582277/" target="_blank" class="contact-item">
                 <i class="fab fa-linkedin-in"></i>
                 <span>LinkedIn</span>
                 <span class="contact-value">Cristhian Davila</span>
@@ -349,7 +361,7 @@
           <a href="https://github.com/CrisDav889" target="_blank" aria-label="GitHub">
             <i class="fab fa-github"></i>
           </a>
-          <a href="https://www.linkedin.com/in/cristhian-davila/" target="_blank" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/cristhian-d%C3%A1vila-482582277/" target="_blank" aria-label="LinkedIn">
             <i class="fab fa-linkedin-in"></i>
           </a>
         </div>
